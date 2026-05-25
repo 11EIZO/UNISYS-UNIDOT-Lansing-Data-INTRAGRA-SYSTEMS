@@ -1,0 +1,439 @@
+2026-03-08 15:42:40,329 [      5]   INFO - #c.i.p.i.b.AppStarter - ------------------------------------------------------ IDE STARTED ------------------------------------------------------
+2026-03-08 15:42:40,353 [     29]   INFO - #c.i.u.s.JBUIScale - System scale factor: 1.25 (JRE-managed HiDPI)
+2026-03-08 15:42:40,355 [     31]   INFO - #c.i.p.i.b.AppStarter - JNA library (64-bit) loaded in 25 ms
+2026-03-08 15:42:40,356 [     32]   INFO - #c.i.u.s.JBUIScale - Computed user scale factor: 1.0 (JRE-managed HiDPI)
+2026-03-08 15:42:40,364 [     40]   INFO - #c.i.p.i.b.AppStarter - IDE: WebStorm (build #WS-253.31033.133, Thu, 19 Feb 2026 06:21:00 GMT)
+2026-03-08 15:42:40,364 [     40]   INFO - #c.i.p.i.b.AppStarter - OS: Windows (11.0)
+2026-03-08 15:42:40,364 [     40]   INFO - #c.i.p.i.b.AppStarter - JRE: 21.0.10+1-b1163.108, amd64 (JetBrains s.r.o.)
+2026-03-08 15:42:40,364 [     40]   INFO - #c.i.p.i.b.AppStarter - JVM: 21.0.10+1-b1163.108 (OpenJDK 64-Bit Server VM)
+2026-03-08 15:42:40,364 [     40]   INFO - #c.i.p.i.b.AppStarter - PID: 21196
+2026-03-08 15:42:40,443 [    119]   INFO - #c.i.p.i.b.AppStarter - JVM options: [abort, vfprintf, -XX:ErrorFile=C:\Users\aydua\java_error_in_webstorm_%p.log, -XX:HeapDumpPath=C:\Users\aydua\java_error_in_webstorm.hprof, -Xms128m, -Xmx2048m, -XX:JbrShrinkingGcMaxHeapFreeRatio=40, -XX:ReservedCodeCacheSize=512m, -XX:+HeapDumpOnOutOfMemoryError, -XX:-OmitStackTraceInFastThrow, -XX:CICompilerCount=2, -XX:+IgnoreUnrecognizedVMOptions, -XX:+UnlockDiagnosticVMOptions, -XX:TieredOldPercentage=100000, -ea, -Dsun.io.useCanonCaches=false, -Dsun.java2d.metal=true, -Djbr.catch.SIGABRT=true, -Djdk.http.auth.tunneling.disabledSchemes="", -Djdk.attach.allowAttachSelf=true, -Djdk.module.illegalAccess.silent=true, -Djdk.nio.maxCachedBufferSize=2097152, -Djava.util.zip.use.nio.for.zip.file.access=true, -Dkotlinx.coroutines.debug=off, -Djava.nio.file.spi.DefaultFileSystemProvider=com.intellij.platform.core.nio.fs.MultiRoutingFileSystemProvider, -Denable.non.commercial.ai.license=true, -Djb.vmOptionsFile=C:\Program Files\JetBrains\WebStorm 2025.3.3\bin/webstorm64.exe.vmoptions, -Xbootclasspath/a:C:\Program Files\JetBrains\WebStorm 2025.3.3\lib\nio-fs.jar, -Djava.system.class.loader=com.intellij.util.lang.PathClassLoader, -Didea.vendor.name=JetBrains, -Didea.paths.selector=WebStorm2025.3, -Djna.boot.library.path=C:\Program Files\JetBrains\WebStorm 2025.3.3/lib/jna/amd64, -Djna.nosys=true, -Djna.noclasspath=true, -Dpty4j.preferred.native.folder=C:\Program Files\JetBrains\WebStorm 2025.3.3/lib/pty4j, -Dio.netty.allocator.type=pooled, -Dskiko.library.path=C:\Program Files\JetBrains\WebStorm 2025.3.3/lib/skiko-awt-runtime-all, -Dintellij.platform.runtime.repository.path=C:\Program Files\JetBrains\WebStorm 2025.3.3/modules/module-descriptors.dat, -Didea.platform.prefix=WebStorm, -Dwsl.use.remote.agent.for.nio.filesystem=true, -Djava.nio.file.spi.DefaultFileSystemProvider=com.intellij.platform.core.nio.fs.MultiRoutingFileSystemProvider, -Dsplash=true, -Daether.connector.resumeDownloads=false, -Dcompose.swing.render.on.graphics=true, --add-opens=java.base/java.io=ALL-UNNAMED, --add-opens=java.base/java.lang=ALL-UNNAMED, --add-opens=java.base/java.lang.ref=ALL-UNNAMED, --add-opens=java.base/java.lang.reflect=ALL-UNNAMED, --add-opens=java.base/java.net=ALL-UNNAMED, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.base/java.nio.charset=ALL-UNNAMED, --add-opens=java.base/java.text=ALL-UNNAMED, --add-opens=java.base/java.time=ALL-UNNAMED, --add-opens=java.base/java.util=ALL-UNNAMED, --add-opens=java.base/java.util.concurrent=ALL-UNNAMED, --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED, --add-opens=java.base/java.util.concurrent.locks=ALL-UNNAMED, --add-opens=java.base/jdk.internal.ref=ALL-UNNAMED, --add-opens=java.base/jdk.internal.vm=ALL-UNNAMED, --add-opens=java.base/sun.net.dns=ALL-UNNAMED, --add-opens=java.base/sun.nio=ALL-UNNAMED, --add-opens=java.base/sun.nio.ch=ALL-UNNAMED, --add-opens=java.base/sun.nio.fs=ALL-UNNAMED, --add-opens=java.base/sun.security.ssl=ALL-UNNAMED, --add-opens=java.base/sun.security.util=ALL-UNNAMED, --add-opens=java.desktop/com.sun.java.swing=ALL-UNNAMED, --add-opens=java.desktop/java.awt=ALL-UNNAMED, --add-opens=java.desktop/java.awt.dnd.peer=ALL-UNNAMED, --add-opens=java.desktop/java.awt.event=ALL-UNNAMED, --add-opens=java.desktop/java.awt.font=ALL-UNNAMED, --add-opens=java.desktop/java.awt.image=ALL-UNNAMED, --add-opens=java.desktop/java.awt.peer=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.text=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.text.html=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.text.html.parser=ALL-UNNAMED, --add-opens=java.desktop/sun.awt=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.datatransfer=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.image=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.windows=ALL-UNNAMED, --add-opens=java.desktop/sun.font=ALL-UNNAMED, --add-opens=java.desktop/sun.java2d=ALL-UNNAMED, --add-opens=java.desktop/sun.swing=ALL-UNNAMED, --add-opens=java.management/sun.management=ALL-UNNAMED, --add-opens=jdk.attach/sun.tools.attach=ALL-UNNAMED, --add-opens=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED, --add-opens=jdk.internal.jvmstat/sun.jvmstat.monitor=ALL-UNNAMED, --add-opens=jdk.jdi/com.sun.tools.jdi=ALL-UNNAMED, -Dide.native.launcher=true, -Djcef.sandbox.ptr=00000080004A0940, -Djcef.sandbox.cefVersion=122.1.9+gd14e051+chromium-122.0.6261.94]
+2026-03-08 15:42:40,443 [    119]   INFO - #c.i.p.i.b.AppStarter - args: 
+2026-03-08 15:42:40,443 [    119]   INFO - #c.i.p.i.b.AppStarter - library path: C:\Program Files\JetBrains\WebStorm 2025.3.3\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Users\aydua\AppData\Local\Programs\Python\Launcher\;C:\Users\aydua\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.2\bin;C:\Program Files\JetBrains\CLion 2025.2.3\bin;C:\Program Files\JetBrains\RustRover 2025.2.4.1\bin;C:\Program Files\JetBrains\PyCharm 2025.2.5\bin;C:\Program Files\JetBrains\DataGrip 2025.3.4\bin;C:\Users\aydua\.dotnet\tools;C:\Program Files\JetBrains\DataSpell 261.21849.35\bin;.
+2026-03-08 15:42:40,443 [    119]   INFO - #c.i.p.i.b.AppStarter - boot library path: C:\Program Files\JetBrains\WebStorm 2025.3.3\jbr\bin
+2026-03-08 15:42:40,449 [    125]   INFO - #c.i.p.i.b.AppStarter - locale=ja_JP JNU=UTF-8 file.encoding=UTF-8
+    idea.home.path=C:\Program Files\JetBrains\WebStorm 2025.3.3
+    idea.config.path=C:\Users\aydua\AppData\Roaming\JetBrains\WebStorm2025.3
+    idea.system.path=C:\Users\aydua\AppData\Local\JetBrains\WebStorm2025.3
+    idea.plugins.path=C:\Users\aydua\AppData\Roaming\JetBrains\WebStorm2025.3\plugins -> java.nio.file.NoSuchFileException: C:\Users\aydua\AppData\Roaming\JetBrains\WebStorm2025.3\plugins
+    idea.log.path=C:\Users\aydua\AppData\Local\JetBrains\WebStorm2025.3\log
+2026-03-08 15:42:40,453 [    129]   INFO - #c.i.p.i.b.AppStarter - CPU cores: 16; ForkJoinPool.commonPool: java.util.concurrent.ForkJoinPool@425abaf4[Running, parallelism = 15, size = 0, active = 0, running = 0, steals = 0, tasks = 0, submissions = 0]; factory: com.intellij.concurrency.IdeaForkJoinWorkerThreadFactory@469c9a0d
+2026-03-08 15:42:40,982 [    658]   INFO - #c.i.p.i.b.AppStarter - Will import config to directory "C:\Users\aydua\AppData\Roaming\JetBrains\WebStorm2025.3" (exists = true). Current entries: ".lock".
+2026-03-08 15:42:40,985 [    661]   INFO - #c.i.o.a.ConfigImportHelper - Importing configs to 'C:\Users\aydua\AppData\Roaming\JetBrains\WebStorm2025.3'; veryFirstStart=false
+2026-03-08 15:42:40,985 [    661]   INFO - #c.i.o.a.ConfigImportHelper - Custom migration option: null
+2026-03-08 15:42:40,986 [    662]   INFO - #c.i.o.a.ConfigImportHelper - Custom import settings: null
+2026-03-08 15:42:40,986 [    662]   INFO - #c.i.o.a.ConfigImportHelper - JB_IMPORT_SETTINGS_FROM=null
+2026-03-08 15:42:41,001 [    677]   INFO - #c.i.o.a.ConfigImportHelper - candidates: []
+2026-03-08 15:42:41,001 [    677]   INFO - #c.i.o.a.ConfigImportHelper - no suitable configs found
+2026-03-08 15:42:41,001 [    677]   INFO - #c.i.o.a.ConfigImportHelper - No configs imported, starting with clean configs at C:\Users\aydua\AppData\Roaming\JetBrains\WebStorm2025.3
+2026-03-08 15:42:41,021 [    697]   INFO - #c.i.p.i.b.ClassicUiToIslandsMigration - Detect if switching to Islands needed: isNewUser=true, experimentalUi=false, allowedUserLafToMigrate=true
+2026-03-08 15:42:41,021 [    697]   INFO - #c.i.p.i.b.AppStarter - Will enter initial app wizard flow.
+2026-03-08 15:42:41,912 [   1588]   INFO - #c.i.i.p.PluginManager - Plugin set resolution:
+Module intellij.sh.frontend.split is not enabled because dependency intellij.platform.frontend.split is not available
+Module intellij.fullLine.chat is not enabled because dependency intellij.ml.llm.core is not available
+Module intellij.fullLine.terraform is not enabled because dependency org.intellij.plugins.hcl is not available
+Module intellij.fullLine.rust is not enabled because dependency com.jetbrains.rust is not available
+Module intellij.fullLine.ruby is not enabled because dependency intellij.ruby.backend is not available
+Module intellij.fullLine.rider is not enabled because dependency com.intellij.modules.rider.cpp.core is not available
+Module intellij.fullLine.rider.shaderlab is not enabled because dependency intellij.fullLine.rider is not available
+Module intellij.fullLine.rider.fsharp is not enabled because dependency intellij.fullLine.rider is not available
+Module intellij.fullLine.rider.csharp is not enabled because dependency intellij.fullLine.rider is not available
+Module intellij.fullLine.rider.cpp is not enabled because dependency intellij.fullLine.rider is not available
+Module intellij.fullLine.rbs is not enabled because dependency intellij.ruby.rbs.backend is not available
+Module intellij.fullLine.python is not enabled because dependency com.intellij.modules.python is not available
+Module intellij.fullLine.python.jupyter is not enabled because dependency intellij.notebooks.core is not available
+Module intellij.fullLine.properties is not enabled because dependency intellij.properties.psi is not available
+Module intellij.fullLine.php is not enabled because dependency com.jetbrains.php is not available
+Module intellij.fullLine.kotlin is not enabled because dependency org.jetbrains.kotlin is not available
+Module intellij.fullLine.kotlin.jupyter is not enabled because dependency intellij.fullLine.kotlin is not available
+Module intellij.fullLine.java is not enabled because dependency intellij.jvm.analysis.impl is not available
+Module intellij.fullLine.go is not enabled because dependency org.jetbrains.plugins.go is not available
+Module intellij.fullLine.erb is not enabled because dependency org.jetbrains.plugins.ruby is not available
+Module intellij.fullLine.cpp is not enabled because dependency intellij.cidr.lang.base is not available
+Module intellij.fullLine.federatedCompute is not enabled because dependency com.intellij.federatedCompute is not available
+Module intellij.fullLine.terraform.local is not enabled because dependency intellij.fullLine.terraform is not available
+Module intellij.fullLine.rust.local is not enabled because dependency intellij.fullLine.rust is not available
+Module intellij.fullLine.ruby.local is not enabled because dependency intellij.fullLine.ruby is not available
+Module intellij.fullLine.rider.local is not enabled because dependency intellij.fullLine.rider is not available
+Module intellij.fullLine.rider.csharp.local is not enabled because dependency intellij.fullLine.rider is not available
+Module intellij.fullLine.rider.cpp.local is not enabled because dependency intellij.fullLine.rider is not available
+Module intellij.fullLine.python.local is not enabled because dependency intellij.fullLine.python is not available
+Module intellij.fullLine.python.jupyter.local is not enabled because dependency intellij.fullLine.python is not available
+Module intellij.fullLine.php.local is not enabled because dependency intellij.fullLine.php is not available
+Module intellij.fullLine.kotlin.local is not enabled because dependency intellij.fullLine.kotlin is not available
+Module intellij.fullLine.kotlin.jupyter.local is not enabled because dependency intellij.fullLine.kotlin.local is not available
+Module intellij.fullLine.java.local is not enabled because dependency intellij.fullLine.java is not available
+Module intellij.fullLine.go.local is not enabled because dependency intellij.fullLine.go is not available
+Module intellij.fullLine.cpp.local is not enabled because dependency intellij.fullLine.cpp is not available
+Module intellij.kotlin.dev is not enabled because dependency org.jetbrains.kotlin is not available
+Module intellij.groovy.dev is not enabled because dependency org.intellij.groovy is not available
+Module intellij.java.dev is not enabled because dependency com.intellij.java is not available
+Module intellij.sh.python is not enabled because dependency com.intellij.modules.python is not available
+Module intellij.xml.langInjection.xpath is not enabled because dependency XPathView is not available
+Module intellij.editorconfig.frontend.split is not enabled because dependency intellij.platform.frontend.split is not available
+Module intellij.kotlin.onboarding.promoter is not enabled because dependency intellij.kotlin.featuresTrainer is not available
+Module intellij.featuresTrainer.onboarding is not enabled because dependency intellij.platform.ide.newUsersOnboarding is not available
+Module intellij.ml.llm.completion is not enabled because dependency intellij.ml.llm.core is not available
+Module intellij.ml.llm.xml.completion is not enabled because dependency intellij.ml.llm.completion is not available
+Module intellij.ml.llm.javaee.spring.completion is not enabled because dependency intellij.ml.llm.completion is not available
+Module intellij.ml.llm.vcs.completion is not enabled because dependency intellij.ml.llm.completion is not available
+Module intellij.ml.llm.rider.shaderlab.completion is not enabled because dependency intellij.fullLine.rider.shaderlab is not available
+Module intellij.ml.llm.rider.godot.completion is not enabled because dependency intellij.fullLine.rider.shaderlab is not available
+Module intellij.ml.llm.rider.fsharp.completion is not enabled because dependency intellij.fullLine.rider.fsharp is not available
+Module intellij.ml.llm.rider.csharp.completion is not enabled because dependency intellij.fullLine.rider.csharp is not available
+Module intellij.ml.llm.rider.cpp.completion is not enabled because dependency intellij.fullLine.rider.cpp is not available
+Module intellij.ml.llm.xdebugger.completion is not enabled because dependency intellij.ml.llm.completion is not available
+Module intellij.ml.llm.rust.completion is not enabled because dependency intellij.fullLine.rust is not available
+Module intellij.ml.llm.cpp.completion is not enabled because dependency intellij.fullLine.cpp is not available
+Module intellij.ml.llm.properties.completion is not enabled because dependency intellij.fullLine.properties is not available
+Module intellij.ml.llm.text.completion is not enabled because dependency intellij.ml.llm.completion is not available
+Module intellij.ml.llm.terraform.completion is not enabled because dependency intellij.fullLine.terraform is not available
+Module intellij.ml.llm.php.completion is not enabled because dependency intellij.fullLine.php is not available
+Module intellij.ml.llm.ruby.completion is not enabled because dependency intellij.fullLine.ruby is not available
+Module intellij.ml.llm.rbs.completion is not enabled because dependency intellij.fullLine.rbs is not available
+Module intellij.ml.llm.go.completion is not enabled because dependency intellij.fullLine.go is not available
+Module intellij.ml.llm.python.completion is not enabled because dependency intellij.fullLine.python is not available
+Module intellij.ml.llm.jupyter.python.completion is not enabled because dependency intellij.fullLine.python is not available
+Module intellij.ml.llm.kotlin.completion is not enabled because dependency intellij.fullLine.kotlin is not available
+Module intellij.ml.llm.jupyter.kotlin.completion is not enabled because dependency intellij.fullLine.kotlin.jupyter is not available
+Module intellij.ml.llm.java.completion is not enabled because dependency intellij.fullLine.java is not available
+Module intellij.ml.llm.erb.completion is not enabled because dependency intellij.fullLine.ruby is not available
+Module intellij.ml.llm.chat.completion is not enabled because dependency intellij.fullLine.chat is not available
+Module intellij.ml.llm.completion.nextEdits.proxy is not enabled because dependency intellij.ml.llm.completion is not available
+Module intellij.ml.llm.experiments is not enabled because dependency intellij.ml.llm.core is not available
+Module intellij.llmInstaller.ds.ide is not enabled because dependency intellij.dataspell.ide.impl is not available
+Module intellij.llmInstaller.ds is not enabled because dependency intellij.dataWrangler.llm is not available
+Module intellij.diagram.properties is not enabled because dependency intellij.properties.backend is not available
+Module intellij.diagram.gradle is not enabled because dependency org.jetbrains.plugins.gradle is not available
+Module intellij.diagram.maven is not enabled because dependency org.jetbrains.idea.maven is not available
+Module intellij.diagram.java is not enabled because dependency com.intellij.java is not available
+Module intellij.webDeployment/phpStorm is not enabled because dependency com.intellij.modules.phpstorm is not available
+Module intellij.textmate.frontend.split is not enabled because dependency intellij.platform.frontend.split is not available
+Module intellij.css.frontend.split is not enabled because dependency intellij.platform.frontend.split is not available
+Module intellij.ml.llm.css.completion is not enabled because dependency intellij.ml.llm.css is not available
+Module intellij.ml.llm.css.less.completion is not enabled because dependency intellij.ml.llm.css is not available
+Module intellij.ml.llm.css.postcss.completion is not enabled because dependency intellij.ml.llm.css is not available
+Module intellij.ml.llm.html.completion is not enabled because dependency intellij.ml.llm.libraries.grazie is not available
+Module intellij.yaml.frontend.split is not enabled because dependency intellij.platform.frontend.split is not available
+Module intellij.ml.llm.json.completion is not enabled because dependency intellij.ml.llm.completion is not available
+Module intellij.searchEverywhereMl.ranking.java is not enabled because dependency com.intellij.java is not available
+Module intellij.ml.llm.yaml.completion is not enabled because dependency intellij.ml.llm.completion is not available
+Module intellij.ml.llm.yaml.javaee.spring.completion is not enabled because dependency intellij.ml.llm.completion is not available
+Module intellij.ml.llm.yaml.json.completion is not enabled because dependency intellij.ml.llm.completion is not available
+Module intellij.yaml.helm is not enabled because dependency org.jetbrains.plugins.go-template is not available
+Module intellij.json.frontend.split is not enabled because dependency intellij.platform.frontend.split is not available
+Module intellij.sass.frontend.split is not enabled because dependency intellij.css.frontend.split is not available
+Module intellij.ml.llm.css.sass.completion is not enabled because dependency intellij.ml.llm.css is not available
+Module intellij.ml.llm.markdown.completion is not enabled because dependency intellij.ml.llm.completion is not available
+Module intellij.markdown.frontmatter.toml is not enabled because dependency org.toml.lang is not available
+Module intellij.ml.llm.terminal.completion is not enabled because dependency intellij.ml.llm.completion is not available
+Module intellij.remoteRun.gradle is not enabled because dependency org.jetbrains.plugins.gradle is not available
+Module intellij.remoteRun.maven is not enabled because dependency org.jetbrains.idea.maven is not available
+Module intellij.terminal.frontend.split is not enabled because dependency intellij.platform.frontend.split is not available
+Module intellij.station.frontend.split is not enabled because dependency com.intellij.jetbrains.client is not available
+Module intellij.ml.llm.sql.completion is not enabled because dependency intellij.ml.llm.libraries.grazie is not available
+Module intellij.database.trialPromotion.idesWithFreeTier is not enabled because dependency intellij.platform.trialPromotion.idesWithFreeTier is not available
+Module intellij.database.frontend.split is not enabled because dependency intellij.platform.frontend.split is not available
+Module intellij.database.java is not enabled because dependency com.intellij.java is not available
+Module intellij.swagger.maven is not enabled because dependency org.jetbrains.idea.maven is not available
+Module intellij.swagger.java is not enabled because dependency com.intellij.java is not available
+Module intellij.httpClient.retrofit.minimal is not enabled because dependency com.intellij.java is not available
+Module intellij.ktor.client.minimal is not enabled because dependency com.intellij.java is not available
+Module intellij.httpClient.okhttp.minimal is not enabled because dependency com.intellij.java is not available
+Module intellij.httpClient.grpc is not enabled because dependency idea.plugin.protoeditor is not available
+Module intellij.httpClient.injection.graphql is not enabled because dependency com.intellij.lang.jsgraphql is not available
+Module intellij.indexing.shared.ultimate.java is not enabled because dependency com.intellij.java is not available
+Module intellij.clouds.docker.file.frontend.split is not enabled because dependency intellij.platform.frontend.split is not available
+Module intellij.remoteRun.gradle.docker is not enabled because dependency org.jetbrains.plugins.gradle is not available
+Module intellij.clouds.docker.java is not enabled because dependency com.intellij.java is not available
+Module intellij.grazie.properties is not enabled because dependency intellij.properties.backend is not available
+Module intellij.grazie.java is not enabled because dependency com.intellij.java is not available
+Module intellij.llmInstaller.pycharm.community is not enabled because dependency intellij.pycharm.community.ide.impl.promotion is not available
+Module intellij.llmInstaller.jupyter is not enabled because dependency intellij.jupyter.core is not available
+Module intellij.vcs.github.ultimate.cron is not enabled because dependency com.intellij.cron is not available
+Module intellij.ml.llm.javascript.completion is not enabled because dependency intellij.ml.llm.libraries.grazie is not available
+Module intellij.fullLine.js.svelte is not enabled because dependency dev.blachut.svelte.lang is not available
+Module intellij.ml.llm.javascript.svelte.completion is not enabled because dependency intellij.fullLine.js.svelte is not available
+Module intellij.fullLine.js.svelte.local is not enabled because dependency intellij.fullLine.js.svelte is not available
+Module intellij.fullLine.js.astro is not enabled because dependency org.jetbrains.plugins.astro is not available
+Module intellij.ml.llm.javascript.astro.completion is not enabled because dependency intellij.fullLine.js.astro is not available
+Module intellij.fullLine.js.astro.local is not enabled because dependency intellij.fullLine.js.astro is not available
+Module intellij.javascript.debugger.javaee is not enabled because dependency intellij.javaee.platform is not available
+Module intellij.javascript.debugger.javaee.jsp is not enabled because dependency intellij.javascript.debugger.javaee is not available
+Module intellij.javascript.java is not enabled because dependency com.intellij.java is not available
+Module intellij.javascript.devkit is not enabled because dependency intellij.devkit.core is not available
+Module intellij.ml.llm.javascript.vue.completion is not enabled because dependency intellij.ml.llm.javascript.completion is not available
+Module intellij.restClient/intelliLangInJs is not enabled because dependency XPathView is not available
+Module intellij.qodana.jvm.maven is not enabled because dependency org.jetbrains.idea.maven is not available
+Module intellij.qodana.jvm.java is not enabled because dependency com.intellij.java is not available
+Module intellij.qodana.jvm.kotlin is not enabled because dependency org.jetbrains.kotlin is not available
+Module intellij.qodana.jvm.groovy is not enabled because dependency org.intellij.groovy is not available
+Module intellij.qodana.jvm.gradle is not enabled because dependency intellij.qodana.jvm.java is not available
+Module intellij.qodana.jvm.dev is not enabled because dependency intellij.java.dev is not available
+Module intellij.qodana.python.community is not enabled because dependency com.intellij.modules.python is not available
+Module intellij.qodana.inspectionKts.kotlin is not enabled because dependency org.jetbrains.kotlin is not available
+Module intellij.qodana.cpp is not enabled because dependency intellij.clion.radler.core is not available
+Module intellij.qodana.jvm.coverage is not enabled because dependency com.intellij.java is not available
+Module intellij.qodana.python.coverage is not enabled because dependency intellij.python is not available
+Module intellij.qodana.php is not enabled because dependency com.jetbrains.php is not available
+Module intellij.qodana.go is not enabled because dependency intellij.go.coverage is not available
+Module intellij.station.aia is not enabled because dependency intellij.ml.llm.mcp is not available
+Module intellij.execution.process.elevation.backend.split is not enabled because dependency intellij.execution.process.elevation is not available
+Module intellij.java.backend.split is not enabled because dependency com.intellij.java is not available
+Module intellij.packageChecker.php is not enabled because dependency com.jetbrains.php is not available
+Module intellij.packageChecker.python is not enabled because dependency com.intellij.modules.python is not available
+Module intellij.packageChecker.java is not enabled because dependency com.intellij.java is not available
+Module intellij.packageChecker.maven is not enabled because dependency intellij.packageChecker.java is not available
+Module intellij.packageChecker.gradle is not enabled because dependency intellij.gradle.dependencyUpdater is not available
+Module intellij.packageChecker.go is not enabled because dependency org.jetbrains.plugins.go is not available
+Module intellij.packageChecker.amper is not enabled because dependency intellij.packageChecker.java is not available
+2026-03-08 15:42:41,926 [   1602]   INFO - #c.i.i.p.PluginManager - Loaded bundled plugins: IDEA CORE (253.31033.133), YAML (253.31033.133), Database Tools and SQL (253.31033.133), JavaScript and TypeScript (253.31033.133), DevKit Runtime (253.31033.133), Shell Script (253.31033.133), Qodana (253.31033.133), Full Line Code Completion (253.31033.133), Mercurial (253.31033.133), Japanese Language Pack / 日本語言語パック (253.31033.133), EditorConfig (253.31033.133), WarmNeon Color Scheme (253.31033.133), Chinese (Simplified) Language Pack / 中文语言包 (253.31033.133), IDE Features Trainer (253.31033.133), CSS (253.31033.133), JavaScript Debugger (253.31033.133), Task Management (253.31033.133), Diagrams (253.31033.133), FTP/SFTP/WebDAV Connectivity (253.31033.133), Refactor-X (253.31033.133), WebP Support (253.31033.133), Performance Testing (253.31033.133), Twilight Color Scheme (253.31033.133), VibrantInk Color Scheme (253.31033.133), Korean Language Pack / 한국어 언어 팩 (253.31033.133), Subversion (253.31033.133), File Watchers (253.31033.133), TextMate Bundles (253.31033.133), Less (253.31033.133), HTML Tools (253.31033.133), Images (253.31033.133), PostCSS (253.31033.133), Copyright (253.31033.133), JSON (253.31033.133), Machine Learning in Search Everywhere (253.31033.133), JSONPath (253.31033.133), Configuration Script (253.31033.133), Monokai Color Scheme (253.31033.133), Sass (253.31033.133), Modal Commit Interface (253.31033.133), Markdown (253.31033.133), Railscasts Color Scheme (253.31033.133), SSH Remote Run (253.31033.133), Terminal (253.31033.133), NetBeans Keymap (253.31033.133), Remote Execution Agent (253.31033.133), Station (253.31033.133), GitHub Color Scheme (253.31033.133), Time Tracking (253.31033.133), Data Editor Support (253.31033.133), Visual Studio Keymap (253.31033.133), Machine Learning Code Completion (253.31033.133), OpenAPI Specifications (253.31033.133), HTTP Client (253.31033.133), Shared Indexes (253.31033.133), Shared Project Indexes (253.31033.133), Cobalt Color Scheme (253.31033.133), VSCode Keymap (253.31033.133), Remote Development Server (253.31033.133), Gherkin (253.31033.133), All Hallow's Eve Color Scheme (253.31033.133), Docker (253.31033.133), Natural Languages (253.31033.133), Eclipse Keymap (253.31033.133), Git (253.31033.133), GitLab (253.31033.133), Backup and Sync (253.31033.133), GitHub (253.31033.133), Webpack (253.31033.133), Tailwind CSS (253.31033.133), React (253.31033.133), Stylelint (253.31033.133), Vite (253.31033.133), Cucumber.js (253.31033.133), Node.js (253.31033.133), Bun (253.31033.133), Handlebars/Mustache (253.31033.133), Vue.js (253.31033.133), TSLint (253.31033.133), Node.js Remote Interpreter (253.31033.133), Styled Components & Styled JSX (253.31033.133), EJS (253.31033.133), Polymer & Web Components (253.31033.133), Prettier (253.31033.133), Next.js (253.31033.133), Karma (253.31033.133), JavaScript Intention Power Pack (253.31033.133), MCP Server (253.31033.133), Blackboard Color Scheme (253.31033.133), Code With Me (253.31033.133), Vagrant (253.31033.133), Package Checker (253.31033.133), Dev Containers (253.31033.133), Endpoints (253.31033.133), Remote Development Gateway (253.31033.133), Async Profiler for IDE Performance Testing (253.31033.133), Angular (253.31033.133), Live Edit (253.31033.133), Pug (ex-Jade) (253.31033.133)
+2026-03-08 15:42:42,025 [   1701]   INFO - #c.i.u.i.PageCacheUtils - File page caching params:
+	DEFAULT_PAGE_SIZE: 10485760
+	Direct memory to use, max: 2126512128
+	FilePageCache: regular
+	Regular FilePageCache: 629145600 bytes
+	DirectByteBuffers pool: 104857600 bytes
+2026-03-08 15:42:42,471 [   2147]   INFO - #c.i.c.d.g.i.DevcontainerPluginManager - Started
+2026-03-08 15:42:42,471 [   2147]   INFO - #c.i.c.d.g.i.DevcontainerPluginManager - Options path: C:\Users\aydua\AppData\Roaming\JetBrains\WebStorm2025.3\options
+2026-03-08 15:42:42,471 [   2147]   INFO - #c.i.p.k.b.BackendKernelServiceKt - Backend started Kernel
+2026-03-08 15:42:42,473 [   2149]   INFO - #c.i.l.u.p.AIPromoWindowAdvisor - Advisor is initialized
+2026-03-08 15:42:42,475 [   2151]   INFO - #c.i.l.u.p.AIPromoWindowAdvisor - Starting calculation of verdict for promo window
+2026-03-08 15:42:42,491 [   2167]   INFO - c.i.o.u.r.overrides - Plugin com.intellij overrides the registry key floating.codeToolbar.show.without.selection declared by plugin com.intellij.
+2026-03-08 15:42:42,496 [   2172]   INFO - #c.i.o.v.n.i.VfsData - Use SoftReference in VFS cache: true
+2026-03-08 15:42:42,496 [   2172]   INFO - #c.i.p.e.i.f.EelMultiRoutingFileSystemBackendInitializationService - Eel MultiRoutingFileSystem backend is initialized
+2026-03-08 15:42:42,524 [   2200]   INFO - #c.i.o.v.n.p.PersistentFSLoader - VFS uses names enumerator over mmapped file
+2026-03-08 15:42:42,525 [   2201]   INFO - #c.i.o.v.n.p.PersistentFSLoader - VFS uses streamlined attributes storage (over mmapped file)
+2026-03-08 15:42:42,537 [   2213]   INFO - #c.i.o.v.n.p.PersistentFSLoader - VFS uses OverMMappedFile(pageSize=67108864, acquireStorageOwnership=true) storage for main file records table
+2026-03-08 15:42:42,537 [   2213]   INFO - #c.i.o.v.n.p.PersistentFSLoader - VFS uses content storage over memory-mapped file, with compression algo: LZ4[ > 8000b ]
+2026-03-08 15:42:42,699 [   2375]   INFO - #c.i.o.v.n.p.PersistentFSLoader - VFS: impl (expected) version=846400, 0 file records, 0 content blobs
+2026-03-08 15:42:42,703 [   2379]   INFO - #c.i.o.v.n.p.FSRecordsImpl - VFS initialized: 181 ms, 0 failed attempts, 0 error(s) were recovered
+2026-03-08 15:42:42,703 [   2379]   INFO - #c.i.o.v.n.p.FSRecordsImpl - VFS scanned: file-by-name index was populated
+2026-03-08 15:42:42,712 [   2388]   INFO - #c.i.o.u.LowMemoryWatcherManager - Use ExponentiallySmoothingTracker(90000 ms)
+2026-03-08 15:42:42,714 [   2390]   INFO - #c.i.o.u.LowMemoryWatcherManager - Subscribing to MemoryPool[G1 Old Gen]{max: 2147483648, threshold: 2040109440 (0.95 * max)}
+2026-03-08 15:42:42,715 [   2391]   INFO - #c.i.o.u.LowMemoryWatcherManager - Schedule GC-time updating: each 15000ms
+2026-03-08 15:42:42,717 [   2393]   INFO - #c.i.o.v.n.p.PersistentFSImpl - VFS.MAX_FILE_LENGTH_TO_CACHE: 1048576
+2026-03-08 15:42:44,914 [   4590]   INFO - #c.i.l.LocalizationStateServiceImpl - [i18n] Localization property from registry is null
+2026-03-08 15:42:44,914 [   4590]   INFO - #c.i.l.u.p.AIPromoWindowAdvisor - Verdict not found in stored state, trying to calculate it
+2026-03-08 15:42:44,915 [   4591]   INFO - #c.i.l.u.p.AIPromoWindowAdvisor - Starting calculation attempt 1 for promo window
+2026-03-08 15:42:44,916 [   4592]   INFO - #c.i.a.o.PathMacrosImpl - Loaded path macros: {}
+2026-03-08 15:42:44,916 [   4592]   INFO - #c.i.s.c.s.IdeStationServerService$Companion - Creating discovery services
+2026-03-08 15:42:44,917 [   4593]   INFO - #c.i.l.u.p.AIOnboardingAudience - Checking if promo is forbidden (attempt 1)
+2026-03-08 15:42:44,931 [   4607]   INFO - #c.i.u.ExperimentalUI - === UI: old -> new ===
+2026-03-08 15:42:44,937 [   4613]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'ide.experimental.ui' has changed to 'true' by SYSTEM
+2026-03-08 15:42:44,937 [   4613]   INFO - #c.i.h.u.LocalHistoryLog - local history version mismatch (was: 0, expected: 7), rebuilding...
+2026-03-08 15:42:44,937 [   4613]   INFO - #c.i.h.u.LocalHistoryLog - FS has been rebuild, rebuilding local history...
+2026-03-08 15:42:44,940 [   4616]   INFO - #c.i.i.p.ExpiredPluginsState - Plugins to skip: []
+2026-03-08 15:42:44,943 [   4619]   INFO - #c.i.i.s.StatisticsRegionSettingsServiceImpl - Statistics. Region code is not_set
+2026-03-08 15:42:44,989 [   4665]   INFO - #c.i.o.v.n.p.FSRecords - VFS health-check enabled: first after 600000 ms, and each following 43200000 ms, wrap in RA: true
+2026-03-08 15:42:44,998 [   4674]   INFO - c.i.s.c.c.n.s.NettyServicesServerBase$Companion - Starting services server on C:\Users\aydua\AppData\Local\Temp\jb.station.ij.21196.sock
+2026-03-08 15:42:45,038 [   4714]   INFO - #c.i.s.c.m.SettingsRepositoryToSettingsSyncMigration - No data from settingsRepository in 'settingsRepository' folder => no migration needed
+2026-03-08 15:42:45,055 [   4731]   INFO - #c.i.i.s.e.StatisticsEventLoggerProvider - Initialize event logger provider for 'MLSE'
+2026-03-08 15:42:45,061 [   4737]   INFO - #c.i.i.s.e.StatisticsEventLoggerProvider - Initialize event logger provider for 'FUS'
+2026-03-08 15:42:45,061 [   4737]   INFO - #c.i.i.s.e.StatisticsEventLoggerProvider - Initialize event logger provider for 'MP'
+2026-03-08 15:42:45,061 [   4737]   INFO - #c.i.i.s.e.StatisticsEventLoggerProvider - Initialize event logger provider for 'TRACE'
+2026-03-08 15:42:45,061 [   4737]   INFO - #c.i.i.s.e.StatisticsEventLoggerProvider - Initialize event logger provider for 'ML'
+2026-03-08 15:42:45,082 [   4758]   INFO - c.i.s.c.c.n.s.NettyServicesServerBase$Companion - Services server started
+2026-03-08 15:42:45,100 [   4776]   INFO - #c.i.l.u.p.AIPromoWindowStatistics - Starting state calculation for stage RemoteDev
+2026-03-08 15:42:45,100 [   4776]   INFO - #c.i.l.u.p.AIPromoWindowStatistics - State calculation for stage RemoteDev finished
+2026-03-08 15:42:45,100 [   4776]   INFO - #c.i.l.u.p.AIPromoWindowStatistics - Starting state calculation for stage CommunityEdition
+2026-03-08 15:42:45,100 [   4776]   INFO - #c.i.l.u.p.AIPromoWindowStatistics - State calculation for stage CommunityEdition finished
+2026-03-08 15:42:45,100 [   4776]   INFO - #c.i.l.u.p.AIPromoWindowStatistics - Starting state calculation for stage Delayed
+2026-03-08 15:42:45,102 [   4778]   INFO - #c.i.l.u.p.AIPromoWindowStatistics - State calculation for stage Delayed finished
+2026-03-08 15:42:45,102 [   4778]   INFO - #c.i.l.u.p.AIPromoWindowStatistics - Starting state calculation for stage LicenseFacadeFail
+2026-03-08 15:42:45,102 [   4778]   INFO - #c.i.l.u.p.AIPromoUtil - awaiting LicensingFacade.getInstance()
+2026-03-08 15:42:45,108 [   4784]   WARN - #c.i.s.c.i.StationSocketConnectionLoop - Discovery connection failed with AnnotatedConnectException(ConnectException) (Connection refused: connect: C:\Users\aydua\AppData\Local\Temp\jb.station.aydua.sock)
+2026-03-08 15:42:45,162 [   4838]   INFO - #o.j.i.BuiltInServerManager - built-in server started, port 63342
+2026-03-08 15:42:45,181 [   4857]   WARN - #c.i.o.e.c.i.EditorColorsManagerImpl - resource not found: colorSchemes/SqlDefault.xml
+2026-03-08 15:42:45,204 [   4880]   WARN - #c.i.o.e.c.i.EditorColorsManagerImpl - resource not found: colorSchemes/sassDefault.xml
+2026-03-08 15:42:45,204 [   4880]   INFO - #c.i.p.trialPromotion - IDE is not managed
+2026-03-08 15:42:45,230 [   4906]   INFO - #c.i.u.n.s.CertificateManager - Default SSL context initialized
+2026-03-08 15:42:45,235 [   4911]   WARN - #c.i.o.e.c.i.EditorColorsManagerImpl - resource not found: colorSchemes/SqlDarcula.xml
+2026-03-08 15:42:45,546 [   5222]   INFO - #c.i.u.ExperimentalUI - === UI: reset laf (com.intellij.ide.ui.laf.UIThemeLookAndFeelInfoImpl[Islands Dark com.intellij.ide.ui.laf.darcula.DarculaLaf] | Islands Dark | Islands Dark) ===
+2026-03-08 15:42:45,551 [   5227]   INFO - #c.i.p.i.b.IdeStartupWizard - Entering startup wizard workflow.
+2026-03-08 15:42:45,556 [   5232]   INFO - #c.i.p.i.b.IdeStartupWizard - IDE startup isEnabled = false, IDEStartupKind = Control, IDEStartup = 2
+2026-03-08 15:42:45,739 [   5415]   INFO - #c.i.u.i.c.d.IndexWriter - Use com.intellij.util.indexing.contentQueue.dev.MultiThreadedWithSuspendIndexWriter@690af80c as (parallel) index writer implementation
+2026-03-08 15:42:45,742 [   5418]   INFO - #c.i.u.i.i.SlruIndexStorageCacheProvider - SLRU cache will be used for indexes
+2026-03-08 15:42:45,742 [   5418]   INFO - #c.i.u.i.i.MapIndexStorageCacheProvider$Companion - Default index storage cache provider [com.intellij.util.indexing.impl.SlruIndexStorageCacheProvider@3616c37b] is used
+2026-03-08 15:42:45,742 [   5418]   INFO - #c.i.o.v.i.l.NativeFileWatcherImpl - Starting file watcher: C:\Program Files\JetBrains\WebStorm 2025.3.3\bin\fsnotifier.exe
+2026-03-08 15:42:45,745 [   5421]   INFO - #c.i.u.i.FileBasedIndexImpl - Loading indexes
+2026-03-08 15:42:45,797 [   5473]   INFO - #c.i.i.s.p.i.SharedIndexMainZipStorage - Shared Indexes Storage is opened and empty
+2026-03-08 15:42:45,802 [   5478]   INFO - #c.i.o.v.i.l.NativeFileWatcherImpl - Native file watcher is operational.
+2026-03-08 15:42:45,957 [   5633]   INFO - #c.i.u.n.IdeProxySelector - unable to autodetect proxy settings, using NO_PROXY
+2026-03-08 15:42:47,000 [   6676]   INFO - c.i.p.i.IdeFingerprint - Calculated dependencies fingerprint in 5014 ms (hash=290timyut6ln3, buildTime=1771482060, appVersion=WS-253.31033.133)
+2026-03-08 15:42:47,031 [   6707]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'filetypes' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,040 [   6716]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'IdIndex' index (applicable providers: [default, fake-storage]), shards = 1
+2026-03-08 15:42:47,040 [   6716]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'html5.custom.attributes.index' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,056 [   6732]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'FrameworkDetectionIndex' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,056 [   6732]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'TodoIndex' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,070 [   6746]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'HashFragmentIndex' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,079 [   6755]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'SchemaTypeInheritance' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,079 [   6755]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'XmlNamespaces' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,079 [   6755]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'sql.routine.index' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,081 [   6757]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'fileIncludes' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,082 [   6758]   INFO - #c.i.f.n.TrigramIndexFilter - Filter exclude extensions is disabled
+2026-03-08 15:42:47,082 [   6758]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'Trigram.Index' index (applicable providers: [default, fake-storage]), shards = 1
+2026-03-08 15:42:47,095 [   6771]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'Stubs' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,097 [   6773]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'sql.types.count.index' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,116 [   6792]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'XmlTagNames' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,118 [   6794]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'FilenameIndex' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,173 [   6849]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'DomFileIndex' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,188 [   6864]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'RelaxSymbolIndex' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,296 [   6972]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'http.request.completion.host' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,321 [   6997]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'http.request.execution.environment' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,335 [   7011]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'json.file.root.values' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,349 [   7025]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'CompassFunctionsIndex' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,361 [   7037]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'css.template.selectors' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,373 [   7049]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'HtmlTagIdIndex' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,383 [   7059]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'editorconfig.index.name' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,397 [   7073]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'CssIndex' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,492 [   7168]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'js.package.index' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,531 [   7207]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'js.test.names' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,531 [   7207]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'SwReferencesIndex' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,548 [   7224]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'OpenapiSpecificationContentIndexer' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,558 [   7234]   WARN - #c.i.p.i.b.IdeStartupWizard - Timeout on waiting for initial start, proceeding the startup flow without waiting.
+2026-03-08 15:42:47,558 [   7234]   INFO - #c.i.p.i.b.IdeStartupWizard - Executing the onboarding flow for adapter com.intellij.ide.startup.importSettings.IdeStartupWizardImpl@7335eb4f.
+2026-03-08 15:42:47,560 [   7236]   INFO - #c.i.p.i.b.IdeStartupWizard - Inside the onboarding flow for adapter com.intellij.ide.startup.importSettings.IdeStartupWizardImpl@7335eb4f. StartupStatus.isCompleted: false
+2026-03-08 15:42:47,560 [   7236]   INFO - #c.i.p.i.b.IdeStartupWizard - Initial startup initialization is not yet complete. Will continue to the wizard (if necessary)
+2026-03-08 15:42:47,560 [   7236]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'http.request.headers.values.index' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,560 [   7236]   INFO - #c.i.p.i.b.IdeStartupWizard - Passing execution control to com.intellij.ide.startup.importSettings.IdeStartupWizardImpl@7335eb4f.
+2026-03-08 15:42:47,560 [   7236]   INFO - #c.i.i.s.i.IdeStartupWizardImpl - Initial startup wizard is enabled. Will start the wizard.
+2026-03-08 15:42:47,575 [   7251]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'http.request.name.index' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,575 [   7251]   INFO - #c.i.i.s.i.t.SettingTransferService - Refreshing the transfer settings data provider.
+2026-03-08 15:42:47,575 [   7251]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found DataSpell2026.1 under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,578 [   7254]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\DataSpell2026.1\options' newest file is dated 2026-03-04T09:39:00.2349871Z
+2026-03-08 15:42:47,581 [   7257]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found acp-agents under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,581 [   7257]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\acp-agents is not prefixed with with any known IDE name. Skipping it
+2026-03-08 15:42:47,581 [   7257]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found DataGrip2025.3 under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,581 [   7257]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Checking for JB IDE data to import took 10ms.
+2026-03-08 15:42:47,581 [   7257]   INFO - #c.i.i.s.i.t.SettingTransferService - Checking for data to import took 6 ms.
+2026-03-08 15:42:47,582 [   7258]   INFO - #c.i.i.s.i.d.SettingsServiceImpl - Took 16ms. to calculate shouldShowImport
+2026-03-08 15:42:47,582 [   7258]   INFO - #c.i.i.s.i.IdeStartupWizardImpl - Settings service reports that we should show the import wizard.
+2026-03-08 15:42:47,582 [   7258]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\DataGrip2025.3\options' newest file is dated 2026-03-02T04:01:44.1736492Z
+2026-03-08 15:42:47,582 [   7258]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found IdeaIC2025.2 under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,585 [   7261]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\IdeaIC2025.2\options' newest file is dated 2026-02-08T09:26:19.6500027Z
+2026-03-08 15:42:47,585 [   7261]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found consentOptions under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,585 [   7261]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\consentOptions is not prefixed with with any known IDE name. Skipping it
+2026-03-08 15:42:47,585 [   7261]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found PrivacyPolicy under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,585 [   7261]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\PrivacyPolicy is not prefixed with with any known IDE name. Skipping it
+2026-03-08 15:42:47,585 [   7261]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found Datagrip under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,585 [   7261]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\Datagrip is not prefixed with with any known IDE name. Skipping it
+2026-03-08 15:42:47,585 [   7261]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found CLion2025.2 under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,588 [   7264]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\CLion2025.2\options' newest file is dated 2025-12-31T12:43:53.5142864Z
+2026-03-08 15:42:47,588 [   7264]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found RustRover2025.2 under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,590 [   7266]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\RustRover2025.2\options' newest file is dated 2025-12-27T20:22:29.4895046Z
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found PyCharm2025.2 under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\PyCharm2025.2\options' newest file is dated 2025-12-03T22:45:50.1020544Z
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found RustRover2025.2-backup under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - RustRover2025.2-backup doesn't contain options directory, skipping it
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found DataSpell2026.1 under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\DataSpell2026.1\options' newest file is dated 2026-03-04T09:39:00.2349871Z
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found acp-agents under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\acp-agents is not prefixed with with any known IDE name. Skipping it
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found DataGrip2025.3 under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\DataGrip2025.3\options' newest file is dated 2026-03-02T04:01:44.1736492Z
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found IdeaIC2025.2 under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\IdeaIC2025.2\options' newest file is dated 2026-02-08T09:26:19.6500027Z
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found consentOptions under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\consentOptions is not prefixed with with any known IDE name. Skipping it
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found PrivacyPolicy under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\PrivacyPolicy is not prefixed with with any known IDE name. Skipping it
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found Datagrip under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\Datagrip is not prefixed with with any known IDE name. Skipping it
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found CLion2025.2 under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\CLion2025.2\options' newest file is dated 2025-12-31T12:43:53.5142864Z
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found RustRover2025.2 under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\RustRover2025.2\options' newest file is dated 2025-12-27T20:22:29.4895046Z
+2026-03-08 15:42:47,603 [   7279]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found PyCharm2025.2 under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,604 [   7280]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - C:\Users\aydua\AppData\Roaming\JetBrains\PyCharm2025.2\options' newest file is dated 2025-12-03T22:45:50.1020544Z
+2026-03-08 15:42:47,604 [   7280]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Found RustRover2025.2-backup under C:\Users\aydua\AppData\Roaming\JetBrains
+2026-03-08 15:42:47,604 [   7280]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - RustRover2025.2-backup doesn't contain options directory, skipping it
+2026-03-08 15:42:47,674 [   7350]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'VueComponentStylesIndex' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,674 [   7350]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'VueNoScriptFilesIndex' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,678 [   7354]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'js.test.names.extensible' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,702 [   7378]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'WebComponentsIndex' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,710 [   7386]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'TypeScriptExternalPathCandidates' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,723 [   7399]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'js.implicit.elements.index' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,727 [   7403]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "Package Checker" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,728 [   7404]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "Subversion" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,728 [   7404]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "YAML" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,728 [   7404]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "EditorConfig" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,728 [   7404]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "MCP Server" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,728 [   7404]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "Natural Languages" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,728 [   7404]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "Gradle for Java" from "IntelliJ IDEA Community 2025.2" could not be migrated to "WebStorm", because of the missing required dependency: com.intellij.java
+2026-03-08 15:42:47,728 [   7404]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "Task Management" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,728 [   7404]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "Terminal" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,728 [   7404]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "Copyright" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,728 [   7404]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "GitLab" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,728 [   7404]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "Full Line Code Completion" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,728 [   7404]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "GitHub" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,728 [   7404]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "Backup and Sync" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,730 [   7406]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "Package Checker" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,731 [   7407]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "Subversion" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,731 [   7407]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "YAML" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,731 [   7407]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "EditorConfig" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,731 [   7407]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "MCP Server" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,731 [   7407]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "Natural Languages" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,731 [   7407]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "Gradle for Java" from "IntelliJ IDEA Community 2025.2" could not be migrated to "WebStorm", because of the missing required dependency: com.intellij.java
+2026-03-08 15:42:47,731 [   7407]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "Task Management" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,731 [   7407]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "Terminal" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,731 [   7407]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "Copyright" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,731 [   7407]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "GitLab" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,731 [   7407]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "Full Line Code Completion" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,731 [   7407]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "GitHub" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,731 [   7407]   INFO - #c.i.i.s.i.j.JbImportServiceImpl - Plugin "Backup and Sync" from "IntelliJ IDEA Community 2025.2" is already present in "WebStorm"
+2026-03-08 15:42:47,740 [   7416]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'HtmlScriptSrcIndex' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,763 [   7439]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'js.string.literal.words.index' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,785 [   7461]   INFO - #c.i.u.i.i.s.IndexStorageLayoutLocator - Layout 'default' will be used to for 'js.custom.single.entry.index' index (applicable providers: [default, fake-storage])
+2026-03-08 15:42:47,971 [   7647]   INFO - #c.i.u.i.FileBasedIndexImpl - Indices to be built:fileIncludes(v = 6),HashFragmentIndex(v = 19111503),js.package.index(v = 12),WebComponentsIndex(v = 5),FilenameIndex(v = 258),CssIndex(v = 43),js.custom.single.entry.index(v = 1234340),DomFileIndex(v = 0),CompassFunctionsIndex(v = 41),http.request.execution.environment(v = 3),http.request.headers.values.index(v = 4),TodoIndex(v = 13),HtmlTagIdIndex(v = 3),SwReferencesIndex(v = 1),js.implicit.elements.index(v = 1234350),json.file.root.values(v = 5),sql.routine.index(v = 1),editorconfig.index.name(v = 5),TypeScriptExternalPathCandidates(v = 0),js.string.literal.words.index(v = 4),IdIndex(v = 22),OpenapiSpecificationContentIndexer(v = 13),Trigram.Index(v = 4),RelaxSymbolIndex(v = 0),html5.custom.attributes.index(v = 1),SchemaTypeInheritance(v = 2),js.test.names.extensible(v = 291975),FrameworkDetectionIndex(v = 65536),css.template.selectors(v = 38),http.request.name.index(v = 2),VueComponentStylesIndex(v = 2),XmlNamespaces(v = 8),sql.types.count.index(v = 0),HtmlScriptSrcIndex(v = 1),XmlTagNames(v = 1),http.request.completion.host(v = 5),js.test.names(v = 25),filetypes(v = 4096),Stubs(v = 46),VueNoScriptFilesIndex(v = 12)
+2026-03-08 15:42:47,971 [   7647]   INFO - #c.i.u.i.FileBasedIndexImpl - Using simple flusher for indexes
+2026-03-08 15:42:47,975 [   7651]   INFO - #c.i.u.i.IndexDataInitializer - Index data initialization done: 2226 ms. Initialized indexes: [filetypes, FilenameIndex, SchemaTypeInheritance, XmlNamespaces, Trigram.Index, html5.custom.attributes.index, sql.routine.index, XmlTagNames, sql.types.count.index, HashFragmentIndex, fileIncludes, IdIndex, DomFileIndex, TodoIndex, FrameworkDetectionIndex, Stubs, RelaxSymbolIndex, CssIndex, HtmlTagIdIndex, editorconfig.index.name, css.template.selectors, CompassFunctionsIndex, json.file.root.values, http.request.execution.environment, http.request.completion.host, js.test.names, OpenapiSpecificationContentIndexer, SwReferencesIndex, js.package.index, WebComponentsIndex, js.string.literal.words.index, HtmlScriptSrcIndex, js.implicit.elements.index, TypeScriptExternalPathCandidates, js.test.names.extensible, VueComponentStylesIndex, VueNoScriptFilesIndex, http.request.name.index, http.request.headers.values.index, js.custom.single.entry.index].
+2026-03-08 15:42:48,325 [   8001]   INFO - #c.i.i.s.i.d.SettingsServiceImpl - Plugin IDs from marketplace were preloaded
+2026-03-08 15:42:48,596 [   8272]   INFO - #c.i.l.u.p.AIPromoUtil - LicensingFacade.getInstance() await finished, is null: false
+2026-03-08 15:42:48,596 [   8272]   INFO - #c.i.l.u.p.AIPromoWindowStatistics - State calculation for stage LicenseFacadeFail finished
+2026-03-08 15:42:48,596 [   8272]   INFO - #c.i.l.u.p.AIPromoWindowStatistics - Starting state calculation for stage NoValidIdeLicense
+2026-03-08 15:42:48,596 [   8272]   INFO - #c.i.l.u.p.AIPromoWindowStatistics - State calculation for stage NoValidIdeLicense finished
+2026-03-08 15:42:48,597 [   8273]   INFO - #c.i.l.u.p.AIPromoWindowStatistics - Starting state calculation for stage NewUser
+2026-03-08 15:42:48,597 [   8273]   INFO - #c.i.l.u.p.AIOnboardingAudience - No promo: new user
+2026-03-08 15:42:48,598 [   8274]   INFO - #c.i.l.u.p.AIPromoWindowStatistics - State calculation for stage NewUser finished
+2026-03-08 15:42:48,707 [   8383]   INFO - #c.i.o.u.i.ExternalUpdateManager - update manager: -
+2026-03-08 15:42:48,806 [   8482]   INFO - #c.i.o.w.i.PainterHelper - (BufferedImageGraphicsConfig) 640x508 non-accelerated non-volatile image created
+2026-03-08 15:42:49,463 [   9139]   INFO - #c.i.p.s.StubIndexImpl - Following stub indices will be built:sql.table.shortName(v = 3),Less.variables(v = 2),ts.local.classes(v = 2),JS.framework.markers.index(v = 2),js.element.qualifiedName(v = 3),js.generics.index(v = 2),Css.custom.mixin(v = 2),Css.class(v = 3),Scss.variable(v = 2),vue.url.index(v = 25),Css.ampersand.selector(v = 2),js.imported.bindings.index(v = 2),vue.components.index(v = 25),vue.global.filters.index(v = 25),angular2.templateUrl.index(v = 9),JS.global.qualified.elements(v = 3),angular2.source.module.index(v = 9),JS.class.super(v = 5),JS.base.types.index(v = 3),js.typedef.index2(v = 2),angular2.metadata.pipe.index(v = 9),angular2.metadata.module.index(v = 9),markdown.header(v = 2),vue.extends.binding.index(v = 25),js.gcl.modules(v = 2),js.lazy.packages(v = 3),angular2.metadata.className.index(v = 9),Css.custom.property(v = 2),vue.composition.app.index(v = 25),angular2.js.html.custom-property.index(v = 9),vue.mixin.binding.index(v = 25),angular2.metadata.node.index(v = 9),ts.external.module.index(v = 3),js.local.namespace.members.index(v = 2),js.doc.modules(v = 2),dom.elementClass(v = 0),postcss.custom.selector(v = 2),angular2.metadata.directive.index(v = 9),postcss.custom.media(v = 2),Scss.function(v = 3),angular2.ivy.module.index(v = 9),Less.mixins(v = 2),js.symbol.index2(v = 6),vuex.store.index(v = 25),Scss.mixin(v = 3),js.namespace.index(v = 2),Scss.placeholder.selector(v = 2),js.nonglobal.symbol.index(v = 2),js.exported.index(v = 2),Css.id(v = 2),js.class.index2(v = 3),JS.class.implements(v = 3),JS.subclass.stub.index(v = 2),ts.embedded.content.index(v = 2),js.used.remote.modules(v = 2),js.symbol.qualified.names.index(v = 1),sql.names(v = 21),amd.requirePaths.index(v = 2),angular2.source.directive.index(v = 9),angular2.js.css.custom-property.index(v = 9),js.export.default.react.component.index(v = 2),vue.options.index(v = 25),angular2.metadata.function.index(v = 9),es6.exported.index(v = 3),vue.global.directives.index(v = 25),sql.column.name(v = 3),Css.attr(v = 2),angular2.source.pipe.index(v = 9),ts.global.exported.index(v = 2),es6.assignment.index(v = 2),vue.id.index(v = 25),dom.namespaceKey(v = 1),js.global.symbol.index(v = 2),js.amd.modules(v = 2),redis.dml.shortName(v = 3),amd.baseUrl.index(v = 2),angular2.symbol.index(v = 9),angular2.ivy.directive.index(v = 9),jade.mixin(v = 2),js.qualified.shortName(v = 4),es6.side.effect.import.index(v = 3),Css.custom.variable(v = 3),ts.external.module.name.index(v = 3),markdown.header.anchor(v = 2),angular2.ivy.pipe.index(v = 9)
+2026-03-08 15:42:49,463 [   9139]   INFO - #c.i.u.i.IndexDataInitializer - Index data initialization done: 1489 ms. Initialized stub indexes: {vuex.store.index, angular2.js.css.custom-property.index, es6.side.effect.import.index, js.lazy.packages, angular2.metadata.module.index, vue.global.filters.index, Scss.function, dom.elementClass, js.global.symbol.index, postcss.custom.media, js.element.qualifiedName, es6.assignment.index, dom.namespaceKey, vue.options.index, sql.table.shortName, Scss.placeholder.selector, ts.external.module.name.index, angular2.metadata.className.index, vue.composition.app.index, angular2.source.directive.index, JS.class.super, Less.variables, angular2.ivy.module.index, angular2.templateUrl.index, js.doc.modules, angular2.js.html.custom-property.index, angular2.symbol.index, js.amd.modules, JS.class.implements, js.export.default.react.component.index, JS.global.qualified.elements, Scss.variable, jade.mixin, angular2.metadata.directive.index, angular2.ivy.directive.index, vue.id.index, js.qualified.shortName, js.local.namespace.members.index, Css.ampersand.selector, Css.attr, js.imported.bindings.index, amd.baseUrl.index, js.symbol.index2, sql.names, ts.external.module.index, angular2.source.module.index, angular2.ivy.pipe.index, js.exported.index, amd.requirePaths.index, Css.custom.variable, angular2.metadata.function.index, vue.extends.binding.index, vue.mixin.binding.index, vue.url.index, es6.exported.index, redis.dml.shortName, JS.subclass.stub.index, ts.embedded.content.index, JS.framework.markers.index, Css.custom.mixin, js.generics.index, Css.class, markdown.header, js.symbol.qualified.names.index, js.used.remote.modules, markdown.header.anchor, angular2.metadata.node.index, angular2.source.pipe.index, postcss.custom.selector, angular2.metadata.pipe.index, ts.global.exported.index, Less.mixins, vue.components.index, js.typedef.index2, js.class.index2, js.gcl.modules, vue.global.directives.index, ts.local.classes, Scss.mixin, sql.column.name, js.nonglobal.symbol.index, Css.custom.property, js.namespace.index, JS.base.types.index, Css.id}.
+2026-03-08 15:42:50,010 [   9686]   INFO - #c.i.i.p.m.MarketplaceRequests - Looking for the last compatible plugin updates for:
+[com.intellij.microservices.ui, Subversion, org.jetbrains.plugins.vue, org.jetbrains.security.package-checker, org.jetbrains.plugins.docker.gateway, com.dmarcotte.handlebars, Git4Idea, NodeJS, tanvd.grazi, org.jetbrains.plugins.vagrant, Docker, com.jetbrains.plugins.jade, com.intellij.jsonpath, gherkin, com.intellij.ko, Karma, com.intellij.swagger, com.jetbrains.performancePlugin, intellij.webp, com.jetbrains.restClient, Refactor-X, com.intellij.mcpServer, com.jetbrains.plugins.webDeployment, intellij.nextjs, cucumber-javascript, intellij.prettierJS, intellij.vitejs, com.intellij.tasks.timeTracking, com.intellij.settingsSync, HtmlTools, com.jetbrains.sh, com.intellij.react, com.intellij.plugins.webcomponents, training, com.jetbrains.lang.ejs, com.intellij.zh, com.deadlock.scsyntax, org.jetbrains.plugins.remote-run, com.intellij.tasks, org.jetbrains.plugins.terminal, JavaScript, org.jetbrains.plugins.node-remote-interpreter, org.intellij.plugins.markdown, com.intellij.database, org.jetbrains.plugins.gitlab, JavaScriptDebugger, org.jetbrains.plugins.yaml, intellij.webpack, org.editorconfig.editorconfigjetbrains, com.intellij.ja, com.intellij.copyright, org.jetbrains.plugins.textmate, intellij.javascript.bun, tslint, org.jetbrains.completion.full.line, org.jetbrains.plugins.github]
+Is update check: true
+2026-03-08 15:42:51,032 [  10708]   INFO - #c.i.p.i.b.IdeStartupWizard - Executing the onboarding flow for adapter com.intellij.ide.c.o.Fl@5a8c1393.
+2026-03-08 15:42:51,035 [  10711]   INFO - #c.i.p.i.b.IdeStartupWizard - Passing execution control to com.intellij.ide.c.o.Fl@5a8c1393.
+2026-03-08 15:42:51,071 [  10747]   INFO - #c.i.o.u.i.UpdateCheckerService - channel: release
+2026-03-08 15:42:51,076 [  10752]   INFO - #c.i.l.LocalizationStateServiceImpl - [i18n] Localization property from registry is null
+2026-03-08 15:42:51,168 [  10844]   WARN - #c.i.s.c.i.StationSocketConnectionLoop - RecentProjects connection failed with AnnotatedConnectException(ConnectException) (Connection refused: connect: C:\Users\aydua\AppData\Local\Temp\jb.station.aydua.sock)
+2026-03-08 15:42:52,082 [  11758]   INFO - #c.i.i.p.m.MarketplaceRequests - Looking for the last compatible plugin updates for:
+[com.intellij.microservices.ui, Subversion, org.jetbrains.plugins.vue, org.jetbrains.security.package-checker, org.jetbrains.plugins.docker.gateway, com.dmarcotte.handlebars, Git4Idea, NodeJS, tanvd.grazi, org.jetbrains.plugins.vagrant, Docker, com.jetbrains.plugins.jade, com.intellij.jsonpath, gherkin, com.intellij.ko, Karma, com.intellij.swagger, com.jetbrains.performancePlugin, intellij.webp, com.jetbrains.restClient, Refactor-X, com.intellij.mcpServer, com.jetbrains.plugins.webDeployment, intellij.nextjs, cucumber-javascript, intellij.prettierJS, intellij.vitejs, com.intellij.tasks.timeTracking, com.intellij.settingsSync, HtmlTools, com.jetbrains.sh, com.intellij.react, com.intellij.plugins.webcomponents, training, com.jetbrains.lang.ejs, com.intellij.zh, com.deadlock.scsyntax, org.jetbrains.plugins.remote-run, com.intellij.tasks, org.jetbrains.plugins.terminal, JavaScript, org.jetbrains.plugins.node-remote-interpreter, org.intellij.plugins.markdown, com.intellij.database, org.jetbrains.plugins.gitlab, JavaScriptDebugger, org.jetbrains.plugins.yaml, intellij.webpack, org.editorconfig.editorconfigjetbrains, com.intellij.ja, com.intellij.copyright, org.jetbrains.plugins.textmate, intellij.javascript.bun, tslint, org.jetbrains.completion.full.line, org.jetbrains.plugins.github]
+Is update check: true
+2026-03-08 15:42:57,931 [  17607]   WARN - #c.i.o.Disposable - use application as a parent disposable
+2026-03-08 15:43:07,447 [  27123]   WARN - #c.i.o.Disposable - use application as a parent disposable
+2026-03-08 15:43:07,447 [  27123]   WARN - #c.i.o.Disposable - use application as a parent disposable
+2026-03-08 15:43:15,700 [  35376]   INFO - #c.i.a.o.PathMacrosImpl - Saved path macros: {}
+2026-03-08 15:43:15,715 [  35391]   INFO - #c.i.c.ComponentStoreImpl - Saving appAIOnboardingPromoWindowAdvisor took 16 ms
+2026-03-08 15:44:23,973 [ 103649]   INFO - #c.i.i.b.j - User is eligible for evaluation feedback request
+2026-03-08 15:44:35,132 [ 114808]   INFO - #c.i.o.u.r.RegistryValue - Registry value 'i18n.locale' has changed to '' by SYSTEM
+2026-03-08 15:44:35,182 [ 114858]   INFO - #c.i.a.o.PathMacrosImpl - Saved path macros: {}
+2026-03-08 15:44:35,316 [ 114992]   INFO - #c.i.i.s.e.u.EventLogExternalUploader - Statistics. Started external process for uploading event log
+2026-03-08 15:44:35,334 [ 115010]   INFO - c.i.s.c.c.n.s.NettyServicesServerBase$Companion - Shutting down services server
+2026-03-08 15:44:35,335 [ 115011]   INFO - #c.i.o.f.i.FileTypeDetectionService - 0 auto-detected files. Detection took 0 ms
+2026-03-08 15:44:35,336 [ 115012]   INFO - c.i.s.c.c.n.s.NettyServicesServerBase$Companion - Services server shut down
+2026-03-08 15:44:37,415 [ 117091]   INFO - #c.i.o.v.i.l.NativeFileWatcherImpl - Watcher terminated with exit code 0
+2026-03-08 15:44:37,416 [ 117092]   INFO - #o.j.i.BuiltInServer - web server stopped
+2026-03-08 15:44:37,419 [ 117095]   INFO - #c.i.d.JVMResponsivenessMonitor - Sampling thread interrupted -> stop sampling
+2026-03-08 15:44:37,419 [ 117095]   INFO - #c.i.d.JVMResponsivenessMonitor - Sampling thread exiting normally
+2026-03-08 15:44:37,423 [ 117099]   INFO - #c.i.u.i.FileBasedIndexImpl - Index dispose started
+2026-03-08 15:44:37,427 [ 117103]   INFO - #c.i.u.i.PersistentDirtyFilesQueue - Dirty file ids stored. Size: 0. Index: 0 Path: C:\Users\aydua\AppData\Local\JetBrains\WebStorm2025.3\index\dirty-file-ids
+2026-03-08 15:44:37,457 [ 117133]   INFO - #c.i.p.s.StubIndexImpl - StubIndexExtension-s were unloaded
+2026-03-08 15:44:37,457 [ 117133]   INFO - #c.i.p.s.SerializationManagerImpl - Start shutting down C:\Users\aydua\AppData\Local\JetBrains\WebStorm2025.3\index\rep.names
+2026-03-08 15:44:37,457 [ 117133]   INFO - #c.i.p.s.SerializationManagerImpl - Finished shutting down C:\Users\aydua\AppData\Local\JetBrains\WebStorm2025.3\index\rep.names
+2026-03-08 15:44:37,458 [ 117134]   INFO - #c.i.u.i.FileBasedIndexImpl - Index dispose completed in 35ms.
+2026-03-08 15:44:37,543 [ 117219]   INFO - #c.i.o.v.n.p.PersistentFSImpl - VFS dispose started
+2026-03-08 15:44:37,543 [ 117219]   INFO - #c.i.o.v.n.p.FSRecordsImpl - VFS closing
+2026-03-08 15:44:37,545 [ 117221]   INFO - #c.i.o.v.n.p.PersistentFSImpl - VFS dispose completed in 2 ms.
+2026-03-08 15:44:37,563 [ 117239]   INFO - #c.i.p.i.b.AppStarter - ------------------------------------------------------ IDE SHUTDOWN ------------------------------------------------------
